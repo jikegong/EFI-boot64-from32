@@ -23,7 +23,7 @@ initrd (hd0,gpt2)/initrd.img
 boot
 ```
 
-注意，上面的`(hd0,gtp2)`和`/dev/mmcblk1p2`要换成你自己的环境。如果是安装ubuntu，基本上`(hd0,gtp2)`不用变。
+注意，上面的`(hd0,gtp2)`和`/dev/mmcblk1p2`要换成你自己的环境。如果是安装ubuntu，基本上`(hd0,gpt2)`不用变。
 
 7、上面的命令输入后，应该能启动ubuntu。
 
